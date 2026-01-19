@@ -130,6 +130,13 @@
 
 <img width="1422" height="712" alt="image" src="https://github.com/user-attachments/assets/9ab952ea-8e2f-4c6b-a6fe-49f23a1f48ab" />
 
+
+
+### 10. FINAL 3D ASSEMBLY 
+
+
+<img width="928" height="624" alt="image" src="https://github.com/user-attachments/assets/30e8216f-0c65-4f66-ac7c-2e2e52ed7de9" />
+
 #  BILL OF MATERIAL 
 
 
