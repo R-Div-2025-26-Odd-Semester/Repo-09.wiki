@@ -23,6 +23,12 @@
 <img width="720" height="1280" alt="image" src="https://github.com/user-attachments/assets/ccbec07f-65de-4413-9108-f7f403da15fe" />
 
 
+### SPRAY PAINTING FOR THE PARTS OF OUR PROTOTYPE
+<img width="478" height="850" alt="image" src="https://github.com/user-attachments/assets/14aa1b5e-f433-4f9c-8484-49840d7b4f3a" />
+
+
+<img width="478" height="850" alt="image" src="https://github.com/user-attachments/assets/ead449c4-d1ad-454b-8738-d49f0d41ac40" />
+
 
 
 ### X AND Y AXIS WAS COMPLETED
